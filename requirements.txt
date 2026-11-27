@@ -1,0 +1,7 @@
+gradio
+openai
+chromadb
+requests
+python-dotenv
+pypdf
+langchain-text-splitters
